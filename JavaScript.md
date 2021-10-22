@@ -19,17 +19,19 @@
 
 >-JavaScript supports data structures such as:
  >arrays, string indexing ,user Objects etc..
+> We can create futures and promises which may be considered a data type but I will have to look into this further for the next journal entry
 
 >-JavaScript supports Data types such as:
 >Strings,boooleans,Integers,floating point,NULL,Undefined
 
 **• Supported Paradigms:**
-
 >Unlike HTML and CSS, JavaScript is a full programming language.
 
 >-Supports loops, functions, and general logic
 
 >-Can simply be used as a calculator (functional)
+
+> JavaScript supports Asynchronous programming, as does Java and Python, however it seems to be a more immediate concern with Java script by loading files and URLs with decent runtime because the concern of the user is more evident
 -
 
 **• Under the Hood:**
