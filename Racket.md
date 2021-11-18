@@ -1,4 +1,19 @@
 # Introduction
+##Variables
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Syntax & Semantics
 # Data Structures & Libraries
 # Under the Hood
