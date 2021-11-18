@@ -1,1 +1,1 @@
-<Racket Journal 1 Entry pending as I am reaching the peak of my semester, Will be updated after my two midterms Nov 1st 2021>
+# Syntax & Semantics
