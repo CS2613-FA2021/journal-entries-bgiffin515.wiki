@@ -1,7 +1,9 @@
 # Introduction
- ** Variables: **
-
-
+**Variables:**
+Declaring variables :
+'''
+(define myInt 10)
+'''
 
 
 
