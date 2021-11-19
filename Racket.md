@@ -1,5 +1,8 @@
 # Introduction
-
+Racket is a new language to most likely every body in the class. The course instructor let us know that it is not overly relevant in todays industry   
+but it is an interesting path to learn more about the bigger picture of programming languages. Before embarking on this learning experience, I find   
+it exiting to be entering a domain where I feel like an absolute beginner again. The difficulty level of the questions is actually very low, the only  
+thing that makes them difficult is the application of a new foreign language.
 # Syntax & Semantics
 ### **Functions**   
 Functions may also be referred to as procedures. The functions require a name to    
@@ -122,10 +125,42 @@ I like to think of structure types similarly to arrayLists in Java. They can con
 Classes are hardly used in Racket. If a programmer is using classes, they may want to consider using another language. However there are   
 always work-arounds. A class is an address that points to addresses with values. This can be done with functional programming using the data structures  
 listed above
+
+### **Libraries**
+In the context of this course, I have been exposed to the #lang racket package that contains all of the basic   
+functionality. As well as #lang slideshow which allows us to create more visual features , like in the assignment   
+- Shapes and Colours
 # Under the Hood
-
-
-
+Racket is a compiled language, it is a part of the Lisp family and is derivative of Scheme.
+Racket has built in functionality just like other functional/non-function languages. Like any compiled language, it is broken down into lower level  
+ binary computer code. Dr Racket enables the programmer to select how much memory is needed to store variables and functions   
+Here is a [Diagram](https://www.semanticscholar.org/paper/RacketScript%3A-a-Racket-to-JavaScript-compiler.-Yaddav/57b9856b37cfff7ed75b5608ccf8d7099e7ff0f7/figure/0) showing the compiling process
 
 # Supported Paradigms
+
+### **Functional**
+Racket supports Functional programming which means it is essentially uses mathematical operations   
+to function. Therefore it purely is seen as a composition of functions without there being mutable data to the extent that it is in OOP
+
+### **Imperative**
+Racket can support imperative programming , meaning that statements can change the programs state. Racket supported   
+Imperative programming allows the statements to perform commands for the computer to execute
+
+### **Object Oriented**
+Racket can support object oriented programming. However its functionality needs to be imported. Without this extra functionality, it reminds me   
+of creating classes in C or assembly, it is very manually constructed to emulate a class similar to those in Java or Python
+
+### **Modular**
+Modular programming is supported in racket, therefore it can be broken down into smaller tasks
+
+### **Meta**
+Racket enables the program to treat other programs as data , this is meta programming. It can read and write other programs
+
+
 # Conclusion & Observations
+Racket does not have the large following that we see with Python, JavaScript and Java. I also found it is difficult to properly   
+track opened and closed brackets. This made me strategize how I format my code. Programs that offer for and while loops   
+feel much more flexible and accessible. However I did find that the set up was very easy. And It does in fact supports every paradigm.   
+Printing shapes in the output was very interesting, it reminded me of some packages used in Python. In the end I would consider 
+this an interesting learning experience, but I do not consider it essential, and I would like to master many other skills   
+before returning to this language.
