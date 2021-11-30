@@ -3,18 +3,20 @@
 ### Keywords
 
 ### Variables
-MATLAB is a dynamically typed language - This means that the type checking of variables is done at runtime instead of at compile time
+>**MATLAB** is a dynamically typed language - This means that the type checking of variables is done at runtime instead of at compile time
 
-The following data types can be used as variables : 
-- char
-- complex
-- double (floating point)
-- single (floating point)
-- integer
-- logical
-- struct
+>>The following data types can be used : 
+>>>
+>- char
+>- complex
+>- double (floating point)
+>- single (floating point)
+>- integer
+>- logical
+>- struct
 
-```
+
+```MATLAB
 mychar = 'H'; %char
 my_char_array = "Hello World"; % char array/string
 z = complex(3,4); % Complex Number
@@ -27,32 +29,69 @@ my_struct.x = 10; % struct field (x) -> struct value: 10
 my_struct.y = 30; % struct field (y) -> struct value: 30
 ```
 
-No key words are needed to declare variables. 
+No key words are needed to declare variables,
+Keywords can be used to type cast such as "double".
 
 ### Functions
-Functions in MATLAB are often saved in other files. However they can be placed at the very bottom of script.
-MATLAB functions also have their own local variables. This means that the functions always return a value. However there is no return statement, 
+> Functions in MATLAB are often saved in other files. However they can be placed at the very bottom of script.
+**MATLAB** functions also have their own local variables. This means that the functions often return a value unless they are meant to plot or print. However, there are return statements used, 
 instead, in the function declaration, we must declare which variable(s) will be returned.
+>> Shown in the code below is a function I used for the MATLAB assignment
+>> This function takes a file with multiple cities, and the index of one of the cities 
+>> which then returns the city name
+```MATLAB
+function [City] = get_city(file,num)
+ City = file(num,1);
+ City = string(table2cell(City(1,1)));
+end
 
-Recursion can be used in MATLAB functions very easily
-
+```
+>**MATLAB** also supports recursive functions
+```MATLAB
+function [x_minus] = count_down(x)
+    if (x==0)
+        disp(0)
+    else
+        disp(x)
+        count_down(x-1);
+    end
+end
+```
 ### Loops
 
-**For loops** in MATLAB are very similar to those in other languages from this course (with the exception of Racket).
-For loops simply have an iterable integer that is incremented within a range. In MATLAB, there is no zeroth 
+> **For loops** in **MATLAB** are very similar to those in other languages from this course (with the exception of Racket).
+For loops simply have an iterable integer that is incremented within a range. In **MATLAB**, there is no zeroth 
 index. Loops must be closed with an "end" statement, rather than being closed with curly brackets or 
 indentation. 
+```MATLAB
+for i =0:10
+    disp(i)
+end
+```
 
-**While loops** are also a common feature in MATLAB, they are similar to for loops , but they do not necessarily increment any variables,
+>**While loops** are also a common feature in **MATLAB**, they are similar to for loops , but they do not necessarily increment any variables,
 instead they will keep looping while a certain condition is true.
 
-### Conditionals
+```MATLAB
+r=0;
+while (r<140)
+    r= randi([0 150]);
+    disp('WHILE LOOP RUNNING')
+end
+disp('WHILE LOOP DONE')
+```
+
+### Conditionals (_[source](https://cdn.educba.com/academy/wp-content/uploads/2019/10/Matlab-example1.png)_)
+
 Conditional statements enable the programmer to control which blocks of code are executed at run time.
 "If statements" require a Boolean expression wrapped in parenthesis followed by a body of code.
 Similarly to loops, they require one end statement at the end (even if there are elseif statements)
 
-### Arithmetic
-MATLAB is essentially a powerful calculator - Arithmetic can be done with values only (no variables)
+![](https://cdn.educba.com/academy/wp-content/uploads/2019/10/Matlab-example1.png)
+
+
+### Arithmetic (_[Source](https://electricalworkbook.com/wp-content/uploads/2018/09/arithmetic_program_web.png)_)
+**MATLAB** is often referred to as a powerful calculator - Arithmetic can be done with values only (no variables)
 There are many mathematical functions that can be used to perform fairly sophisticated expressions
 - Addition
 - Subtraction
@@ -63,9 +102,16 @@ There are many mathematical functions that can be used to perform fairly sophist
 - Trigonometry
 - Linear Algebra
 
-### Plotting/Graphing
+![](https://electricalworkbook.com/wp-content/uploads/2018/09/arithmetic_program_web.png)
 
+### Plotting/Graphing _([source](https://www.mathworks.com/help/matlab/ref/plot.html))_
 
+>**MATLAB** is often used for engineering
+ purposes such as data science and signal processing.   
+>>In my Electrical Engineering courses    
+we often use MATLAB to plot and analyze sinusoids   
+
+![](https://www.mathworks.com/help/examples/graphics/win64/CreateLinePlotExample_01.png)
 
 
 
