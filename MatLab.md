@@ -1,5 +1,26 @@
 # Syntax & Semantics
 
+### Keywords
+
+###Variables
+
+
+
+
+###Functions
+
+
+### Conditionals
+
+
+### Arithmetic
+
+
+
+### Plotting
+
+
+
 
 
 
