@@ -1,6 +1,5 @@
 # Syntax & Semantics
 
-### Keywords
 
 ### Variables
 >**MATLAB** is a dynamically typed language - This means that the type checking of variables is done at runtime instead of at compile time
