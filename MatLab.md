@@ -1,5 +1,21 @@
 # Syntax & Semantics
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Data Structures & Libraries
 
 # Supported Paradigms
