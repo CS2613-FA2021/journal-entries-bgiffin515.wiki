@@ -9,10 +9,23 @@ The following data types can be used as variables :
 - char
 - complex
 - double (floating point)
+- single (floating point)
 - integer
 - logical
-- single (floating point)
 - struct
+
+```
+mychar = 'H'; %char
+my_char_array = "Hello World"; % char array/string
+z = complex(3,4); % Complex Number
+my_double = double(3.14); % Double
+my_single = single(3.14); % Single
+my_signed_integer = int8(-10); %Integer
+my_unsigned_integer = uint8(10); %Unsigned Integer
+my_logical_boolean = ~(0==0.1); % Boolan (0,1)
+my_struct.x = 10; % struct field (x) -> struct value: 10
+my_struct.y = 30; % struct field (y) -> struct value: 30
+```
 
 No key words are needed to declare variables. 
 
