@@ -1,8 +1,8 @@
-### Syntax & Semantics
+# Syntax & Semantics
 
-### Data Structures & Libraries
+# Data Structures & Libraries
 
-### Supported Paradigms
+# Supported Paradigms
 
 
-### Under the Hood
+# Under the Hood
