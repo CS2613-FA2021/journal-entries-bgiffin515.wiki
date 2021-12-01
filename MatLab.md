@@ -120,10 +120,14 @@ we often use MATLAB to plot and analyze sinusoids
 ### Matrices (_[source1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWKfIYHf522BzrQ066ES029RG_AOnyZKIdFA&usqp=CAU)_) (_[source2](https://www.mathworks.com/help/examples/matlab/win64/nddemo_02.gif)_)
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWKfIYHf522BzrQ066ES029RG_AOnyZKIdFA&usqp=CAU)   
-MATLAB is in fact short for "Matrix Laboratory"    
+>**MATLAB **is in fact short for "Matrix Laboratory"    
 matrices allow us to store values in multiple dimensions,   
 enabling sophisticated engineering and mathematical equations   
 to be solved.   
+>> Description:   ...
+
+   
+   
 ![](https://www.mathworks.com/help/examples/matlab/win64/nddemo_02.gif)   
 
 ### Arrays 
