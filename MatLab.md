@@ -124,7 +124,7 @@ we often use MATLAB to plot and analyze sinusoids
 matrices allow us to store values in multiple dimensions,   
 enabling sophisticated engineering and mathematical equations   
 to be solved.   
->> Description:  Matrices in MATLAB are the most basic data structure. 
+>> Description:  Matrices in MATLAB are the most basic data structure.     
 They are a 2 dimensional arrays arranged in rows and columns
 
    
