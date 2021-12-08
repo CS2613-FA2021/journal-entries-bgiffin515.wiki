@@ -115,7 +115,7 @@ we often use MATLAB to plot and analyze sinusoids
 
 
 
-# Data Structures & Libraries
+# Data Structures & Libraries 
 
 ### Matrices (_[source1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWKfIYHf522BzrQ066ES029RG_AOnyZKIdFA&usqp=CAU)_) (_[source2](https://www.mathworks.com/help/examples/matlab/win64/nddemo_02.gif)_)
 
@@ -129,17 +129,18 @@ They are a 2 dimensional arrays arranged in rows and columns
 
    
    
+
+
+### Arrays ([_Source_](https://www.mathworks.com/help/examples/matlab/win64/nddemo_02.gif))
+> Arrays are a data structure that encompasses the Matrix data structure     
+however Arrays can be 1...n dimensional   
 ![](https://www.mathworks.com/help/examples/matlab/win64/nddemo_02.gif)   
-
-### Arrays 
-> Arrays are a data structure that encompasses the Matrix data structure   
-however Arrays can be 1...n dimensional
-
-### Tables
+### Tables ([_Source_](https://www.excel-easy.com/examples/images/xml/excel-file.png))
+![](https://www.excel-easy.com/examples/images/xml/excel-file.png)
 > Tables can be made by reading data from a file   
 using the readtable function
 
-### Libraries
+### Libraries ([_Source_](https://media4.giphy.com/media/xwnz5D95v14oo/giphy.gif))
 ![](https://media4.giphy.com/media/xwnz5D95v14oo/giphy.gif)
 > Libraries in MATLAB can be accessed using the Library Browser built into   
 the MATLAB environment. These Libraries can include functionality that   
@@ -174,13 +175,13 @@ This means the statements can change the program's state.
 ```MATLAB
 f_x = 2 *x +1
 ```
->> **Procedural Programming**
+>> **Procedural Programming** ([_Source_](https://qualidian.com/wp-content/uploads/2020/05/20200513-featured-image-1024x512.jpg))
 Procedural programming allows the programmer to define   
 a series or structure of computations that are executed   
 until the desired results are accomplished
 ![](https://qualidian.com/wp-content/uploads/2020/05/20200513-featured-image-1024x512.jpg)
 
->> **Object Oriented Programming** 
+>> **Object Oriented Programming** ([_Source_](https://www.mathworks.com/products/matlab/object-oriented-programming/_jcr_content/mainParsys/band_1981140664_copy_1348844862/mainParsys/columns/2/image_1551718569_cop.adapt.1200.medium.gif/1614191433843.gif))
 MATLAB supports the use of programmer defined objects.   
 Meaning the programmer can create objects that contain data   
 in the form of attributes, and they contain functions   
@@ -189,4 +190,14 @@ often referred to as methods
 
 
 
-# Under the Hood
+# Under the Hood ([_Source_](https://media.wired.com/photos/5c9ba67d1e34481170ef2bcd/16:9/w_2400,h_1350,c_limit/Culture_Matrix_RedPillBluePill-1047403844.jpg))   
+![](https://media.wired.com/photos/5c9ba67d1e34481170ef2bcd/16:9/w_2400,h_1350,c_limit/Culture_Matrix_RedPillBluePill-1047403844.jpg)
+
+
+# Observations
+> MATLAB is the first programming language I have ever learned.   
+I would not advise this for those who want to understand   
+computer science holistically. In my experience,   
+MATLAB is the most useful language for electrical engineering purposes.   
+The sophisticated mathematical and graphing functions allows for       
+the programmer to eloquently do signal processing and analyzing experimental data.
