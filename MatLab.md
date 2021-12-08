@@ -124,7 +124,7 @@ we often use MATLAB to plot and analyze sinusoids
 matrices allow us to store values in multiple dimensions,   
 enabling sophisticated engineering and mathematical equations   
 to be solved.   
->> Description:  Matrices in MATLAB are the most basic data structure.     
+>> Matrices in MATLAB are the most basic data structure.     
 They are a 2 dimensional arrays arranged in rows and columns
 
    
@@ -132,13 +132,61 @@ They are a 2 dimensional arrays arranged in rows and columns
 ![](https://www.mathworks.com/help/examples/matlab/win64/nddemo_02.gif)   
 
 ### Arrays 
+> Arrays are a data structure that encompasses the Matrix data structure   
+however Arrays can be 1...n dimensional
 
 ### Tables
+> Tables can be made by reading data from a file   
+using the readtable function
 
 ### Libraries
+![](https://media4.giphy.com/media/xwnz5D95v14oo/giphy.gif)
+> Libraries in MATLAB can be accessed using the Library Browser built into   
+the MATLAB environment. These Libraries can include functionality that   
+is very sophisticated and would be time-costly on the programmer to   
+write manually. **Examples include**:   
+- Derivative/Integrator packages
+- Bit Operations
+- Matrix Operations
+- Many more !
+
 
 
 # Supported Paradigms
+> MATLAB is referred to as a multi-paradigm programming language   
+> The Following programming paradigms are supported:
+>> **Functional Programming**
+MATLAB enables the programmer to build a program constructed by composing functions. The functions are defined by expressions that map values to other values.   
+As a programming language often used in Academia, functional programming   
+allows expressions influenced by lambda calculus
+
+```MATLAB
+a = 1.3;
+b = .2;
+c = 30;
+parabola = @(x) a*x.^2 + b*x + c;
+```
+>> **Imperative Programming**
+Imperative programming can be compared to   
+the use of imperative mood in regular languages.
+This means the statements can change the program's state.
+
+```MATLAB
+f_x = 2 *x +1
+```
+>> **Procedural Programming**
+Procedural programming allows the programmer to define   
+a series or structure of computations that are executed   
+until the desired results are accomplished
+![](https://qualidian.com/wp-content/uploads/2020/05/20200513-featured-image-1024x512.jpg)
+
+>> **Object Oriented Programming** 
+MATLAB supports the use of programmer defined objects.   
+Meaning the programmer can create objects that contain data   
+in the form of attributes, and they contain functions   
+often referred to as methods   
+![](https://www.mathworks.com/products/matlab/object-oriented-programming/_jcr_content/mainParsys/band_1981140664_copy_1348844862/mainParsys/columns/2/image_1551718569_cop.adapt.1200.medium.gif/1614191433843.gif)
+
 
 
 # Under the Hood
