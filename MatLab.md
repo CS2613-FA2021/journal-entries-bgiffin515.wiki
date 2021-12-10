@@ -201,7 +201,10 @@ often referred to as methods
    
 >> Variables are saved between run times (This can cause varying results if not careful)   
    
-
+> **Interpreted Language**   
+>> MATLAB is an interpreted language therefore   
+>> It does not break the code down into machine code
+>>  rather , it gets executed by another program
     
 
 # Observations
