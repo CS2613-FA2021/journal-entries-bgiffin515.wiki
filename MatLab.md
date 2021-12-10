@@ -202,6 +202,8 @@ often referred to as methods
 >> Variables are saved between run times (This can cause varying results if not careful)   
    
 
+    
+
 # Observations
 > MATLAB is the first programming language I have ever learned.   
 I would not advise this for those who want to understand   
