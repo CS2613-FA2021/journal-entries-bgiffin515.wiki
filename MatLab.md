@@ -192,7 +192,7 @@ often referred to as methods
 
 # Under the Hood ([_Source_](https://media.wired.com/photos/5c9ba67d1e34481170ef2bcd/16:9/w_2400,h_1350,c_limit/Culture_Matrix_RedPillBluePill-1047403844.jpg))   
 ![](https://media.wired.com/photos/5c9ba67d1e34481170ef2bcd/16:9/w_2400,h_1350,c_limit/Culture_Matrix_RedPillBluePill-1047403844.jpg)
-> **MATLAB ENV has plenty of unique features **  
+> **MATLAB ENV has plenty of unique feature** 
 >> Variable window allowing for the user to open up tables and other visual data structures   
    
 >> Command Window where functions can be made without adding code to the script   
