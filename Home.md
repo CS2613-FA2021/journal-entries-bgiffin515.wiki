@@ -1,5 +1,4 @@
-Welcome to the journal-entries-bgiffin515 wiki!
-## [Racket](https://github.com/CS2613-FA2021/journal-entries-bgiffin515/wiki/Racket)
-## [JavaScript](https://github.com/CS2613-FA2021/journal-entries-bgiffin515/wiki/JavaScriptt)
-## [Python](https://github.com/CS2613-FA2021/journal-entries-bgiffin515/wiki/Python)
-## [MatLab](https://github.com/CS2613-FA2021/journal-entries-bgiffin515/wiki/MatLab)
+<table>
+<tr><td><div contenteditable>I'm editable</div></td><td><div contenteditable>I'm also editable</div></td></tr>
+<tr><td>I'm not editable</td></tr>
+</table>
